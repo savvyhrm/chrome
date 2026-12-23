@@ -1,3 +1,3 @@
 $(document).ready(function(){
-    alert('che');
+    console.log('che 123456788');
 })
